@@ -1,0 +1,396 @@
+#main-banner .title-container h1, #main-banner .title-container h2 {
+  text-shadow: 2px 2px 5px #000000;
+}
+
+.jobs-container h2, .services-container h1 {
+  font-size: 3rem;
+  text-align: center;
+  margin: 1rem 0;
+}
+
+.jobs-container .jobs-projects .another-project .job-card, .jobs-container .jobs-projects .first-project {
+  background-size: cover;
+  background-position: center;
+}
+
+.jobs-container .jobs-projects .another-project .job-card .job-card-cover, .jobs-container .jobs-projects .first-project .job-card-cover, .jobs-container .jobs-projects .another-project .job-card .job-card-title, .jobs-container .jobs-projects .first-project .job-card-title, .jobs-container .jobs-projects .another-project .job-card .job-card-description, .jobs-container .jobs-projects .first-project .job-card-description {
+  opacity: 0;
+}
+@media (max-width: 450px) {
+  .jobs-container .jobs-projects .another-project .job-card .job-card-cover, .jobs-container .jobs-projects .first-project .job-card-cover, .jobs-container .jobs-projects .another-project .job-card .job-card-title, .jobs-container .jobs-projects .first-project .job-card-title, .jobs-container .jobs-projects .another-project .job-card .job-card-description, .jobs-container .jobs-projects .first-project .job-card-description {
+    opacity: 1;
+  }
+}
+.jobs-container .jobs-projects .another-project .job-card:hover .job-card-cover, .jobs-container .jobs-projects .first-project:hover .job-card-cover, .jobs-container .jobs-projects .another-project .job-card:hover .job-card-title, .jobs-container .jobs-projects .first-project:hover .job-card-title, .jobs-container .jobs-projects .another-project .job-card:hover .job-card-description, .jobs-container .jobs-projects .first-project:hover .job-card-description {
+  opacity: 1;
+}
+
+.btn {
+  padding: 0.5rem 0.8rem;
+  border: 1px solid #fff;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: #0c0d0e;
+}
+.btn:hover {
+  border-color: #dfce12;
+  color: #fff;
+}
+.btn-primary {
+  background-color: #dfce12;
+  border-color: #dfce12;
+}
+.btn-primary:hover {
+  background-color: transparent;
+}
+.btn-radius {
+  margin: 2rem 0;
+  border-radius: 5rem;
+  padding: 1rem 3rem;
+  font-size: 1.5rem;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins";
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+#main-banner {
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(../img/office.jpg);
+  height: 80vh;
+  background-size: cover;
+  background-position: center;
+}
+@media (max-width: 450px) {
+  #main-banner {
+    height: 100vh;
+  }
+}
+@media (max-width: 450px) {
+  #main-banner nav {
+    display: none;
+  }
+}
+#main-banner .nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  background-color: #000000;
+  z-index: 10;
+}
+@incline mobile {
+  #main-banner .nav-container {
+    padding: 0.5rem;
+  }
+}
+#main-banner .nav-container-logo {
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.1s ease-in-out;
+}
+#main-banner .nav-container-logo:hover {
+  color: #dfce12;
+}
+#main-banner .nav-container-navbar {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+#main-banner .nav-container-navbar li {
+  margin: 0.5rem 1rem;
+}
+#main-banner .nav-container-navbar li a {
+  color: #fff;
+  transition: all 0.1s ease-in-out;
+}
+#main-banner .nav-container-navbar li a:hover {
+  color: #dfce12;
+}
+#main-banner .nav-container-navbar li .btn-primary {
+  color: #0c0d0e;
+}
+#main-banner .nav-container .fas.fa-bars {
+  color: #fff;
+  font-size: 2rem;
+  cursor: pointer;
+  display: none;
+}
+@media (max-width: 450px) {
+  #main-banner .nav-container .fas.fa-bars {
+    display: block;
+  }
+}
+#main-banner .title-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #fff;
+}
+@media (max-width: 450px) {
+  #main-banner .title-container {
+    text-align: center;
+  }
+}
+#main-banner .title-container h2 {
+  font-size: 2rem;
+}
+@media (max-width: 450px) {
+  #main-banner .title-container h2 {
+    margin: 2rem;
+  }
+}
+#main-banner .title-container h1 {
+  font-size: 3rem;
+}
+@media (max-width: 450px) {
+  #main-banner .title-container h1 {
+    font-size: 2.5rem;
+  }
+}
+
+.services-container {
+  text-align: center;
+  padding: 1.5rem;
+}
+.services-container h1 {
+  margin-top: 3rem;
+}
+.services-container .services-card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 2rem;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+.services-container .services-card-container .services-card {
+  max-width: 370px;
+  padding: 0.8rem;
+  border: 1px solid #dddfe6;
+  transition: 0.2s;
+}
+.services-container .services-card-container .services-card i {
+  color: #dfce12;
+  font-size: 4rem;
+  display: block;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+.services-container .services-card-container .services-card h2 {
+  font-size: 1.5rem;
+  margin: 1rem;
+}
+.services-container .services-card-container .services-card p {
+  color: #777;
+  line-height: 1.5;
+  font-size: 1rem;
+  margin: 1rem;
+}
+.services-container .services-card-container .services-card:hover {
+  box-shadow: 0 0 10px #ccc;
+}
+
+.jobs-container {
+  margin-top: 2rem;
+  background-color: #dddfe6;
+  padding: 1rem;
+}
+@media (max-width: 450px) {
+  .jobs-container {
+    padding: 1rem 2rem;
+  }
+}
+.jobs-container h2 {
+  margin-top: 3rem;
+}
+.jobs-container .jobs-projects {
+  display: flex;
+  justify-content: center;
+  padding: 2rem 0;
+  gap: 1rem;
+}
+@media (max-width: 450px) {
+  .jobs-container .jobs-projects {
+    flex-wrap: wrap;
+  }
+}
+.jobs-container .jobs-projects .first-project {
+  min-width: 30%;
+  height: 450px;
+  min-height: 50%;
+  background-image: url("../img/job1.jpg");
+  position: relative;
+  cursor: pointer;
+  transition: 0.5s ease-in-out;
+}
+@media (max-width: 450px) {
+  .jobs-container .jobs-projects .first-project {
+    min-width: 100%;
+    height: 250px;
+  }
+}
+.jobs-container .jobs-projects .another-project {
+  display: flex;
+  flex-wrap: wrap;
+  width: 50%;
+  gap: 1rem;
+}
+@media (max-width: 450px) {
+  .jobs-container .jobs-projects .another-project {
+    width: 100%;
+  }
+}
+.jobs-container .jobs-projects .another-project .job-card {
+  width: 47%;
+  max-height: 50%;
+  position: relative;
+  cursor: pointer;
+}
+@media (max-width: 450px) {
+  .jobs-container .jobs-projects .another-project .job-card {
+    min-width: 100%;
+    height: 250px;
+  }
+}
+.jobs-container .jobs-projects .another-project #job2 {
+  background-image: url("../img/job2.jpg");
+}
+.jobs-container .jobs-projects .another-project #job3 {
+  background-image: url("../img/job3.jpg");
+}
+.jobs-container .jobs-projects .another-project #job4 {
+  background-image: url("../img/job4.jpg");
+}
+.jobs-container .jobs-projects .another-project #job5 {
+  background-image: url("../img/job5.jpg");
+}
+.jobs-container .jobs-projects .job-card-cover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 3px solid #dfce12;
+  background-color: rgba(0, 0, 0, 0.8);
+  padding: 1rem;
+}
+.jobs-container .jobs-projects .job-card-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-top: 0;
+  color: #fff;
+  transition: 0.3s;
+}
+.jobs-container .jobs-projects .job-card-description {
+  text-align: center;
+  color: #fff;
+  padding: 0 1rem;
+  font-size: 0.8rem;
+}
+
+footer {
+  background-color: #1d1d1d;
+  color: #777;
+  padding: 5rem 2rem;
+}
+@media (max-width: 450px) {
+  footer {
+    padding: 2rem 1rem;
+  }
+}
+footer .footer-container {
+  width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+}
+@media (max-width: 450px) {
+  footer .footer-container {
+    max-width: 100%;
+    flex-direction: column;
+  }
+}
+footer .footer-container .footer-title {
+  color: #fff;
+  font-weight: bold;
+}
+@media (max-width: 450px) {
+  footer .footer-container .footer-title {
+    margin-bottom: 1rem;
+  }
+}
+footer .footer-desc-container, footer .footer-links-container {
+  width: 50%;
+  padding: 1rem;
+}
+@media (max-width: 450px) {
+  footer .footer-desc-container, footer .footer-links-container {
+    width: 100%;
+    text-align: center;
+  }
+}
+footer .footer-desc-container p {
+  width: 70%;
+  line-height: 1.5;
+}
+@media (max-width: 450px) {
+  footer .footer-desc-container p {
+    width: 100%;
+  }
+}
+footer .footer-links-container {
+  display: flex;
+}
+@media (max-width: 450px) {
+  footer .footer-links-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+}
+footer .footer-links-container-list {
+  padding: 0 1rem;
+}
+footer .footer-links-container-list li {
+  margin-bottom: 0.5rem;
+}
+footer .footer-links-container-list li a {
+  color: #777;
+  transition: 0.3s;
+}
+footer .footer-links-container-list li a:hover {
+  color: #fff;
+}
+footer .footer-copy-right-container {
+  width: 100%;
+}
+@media (max-width: 450px) {
+  footer .footer-copy-right-container {
+    margin-top: 4rem;
+    text-align: center;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */
